@@ -1,359 +1,345 @@
-{\rtf1\ansi\ansicpg1251\cocoartf2822
-\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;}
-{\colortbl;\red255\green255\blue255;\red70\green137\blue204;\red23\green24\blue24;\red140\green211\blue254;
-\red202\green202\blue202;\red109\green109\blue109;\red194\green126\blue101;\red109\green115\blue120;\red183\green111\blue247;
-\red212\green212\blue212;\red167\green197\blue152;}
-{\*\expandedcolortbl;;\cssrgb\c33725\c61176\c83922;\cssrgb\c11765\c12157\c12549;\cssrgb\c61176\c86275\c99608;
-\cssrgb\c83137\c83137\c83137;\cssrgb\c50196\c50196\c50196;\cssrgb\c80784\c56863\c47059;\cssrgb\c50196\c52549\c54510;\cssrgb\c77255\c54118\c97647;
-\cssrgb\c86275\c86275\c86275;\cssrgb\c70980\c80784\c65882;}
-\paperw11900\paperh16840\margl1440\margr1440\vieww30040\viewh16560\viewkind0
-\deftab720
-\pard\pardeftab720\partightenfactor0
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMB Mobile Giveaway</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- React & ReactDOM -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    
+    <!-- Babel (to compile JSX in browser) -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
 
-\f0\fs28 \cf2 \cb3 \expnd0\expndtw0\kerning0
-<!DOCTYPE\cf4  html\cf2 >\cf5 \cb1 \
-\cf6 \cb3 <\cf2 html\cf5  \cf4 lang\cf6 =\cf7 "en"\cf6 >\cf5 \cb1 \
-\cf6 \cb3 <\cf2 head\cf6 >\cf5 \cb1 \
-\cb3     \cf6 <\cf2 meta\cf5  \cf4 charset\cf6 =\cf7 "UTF-8"\cf6 >\cf5 \cb1 \
-\cb3     \cf6 <\cf2 meta\cf5  \cf4 name\cf6 =\cf7 "viewport"\cf5  \cf4 content\cf6 =\cf7 "width=device-width, initial-scale=1.0"\cf6 >\cf5 \cb1 \
-\cb3     \cf6 <\cf2 title\cf6 >\cf5 SMB Mobile Giveaway\cf6 </\cf2 title\cf6 >\cf5 \cb1 \
-\cb3     \cb1 \
-\cb3     \cf8 <!-- Tailwind CSS -->\cf5 \cb1 \
-\cb3     \cf6 <\cf2 script\cf5  \cf4 src\cf6 =\cf7 "https://cdn.tailwindcss.com"\cf6 ></\cf2 script\cf6 >\cf5 \cb1 \
-\cb3     \cb1 \
-\cb3     \cf8 <!-- React & ReactDOM -->\cf5 \cb1 \
-\cb3     \cf6 <\cf2 script\cf5  \cf4 crossorigin\cf5  \cf4 src\cf6 =\cf7 "https://unpkg.com/react@18/umd/react.production.min.js"\cf6 ></\cf2 script\cf6 >\cf5 \cb1 \
-\cb3     \cf6 <\cf2 script\cf5  \cf4 crossorigin\cf5  \cf4 src\cf6 =\cf7 "https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"\cf6 ></\cf2 script\cf6 >\cf5 \cb1 \
-\cb3     \cb1 \
-\cb3     \cf8 <!-- Babel (to compile JSX in browser) -->\cf5 \cb1 \
-\cb3     \cf6 <\cf2 script\cf5  \cf4 src\cf6 =\cf7 "https://unpkg.com/@babel/standalone/babel.min.js"\cf6 ></\cf2 script\cf6 >\cf5 \cb1 \
-\
-\cb3     \cf6 <\cf2 style\cf6 >\cf5 \cb1 \
-\cb3         \cf8 /* Custom Animations */\cf5 \cb1 \
-\cb3         \cf9 @keyframes\cf5  \cf7 fadeIn\cf5  \cf10 \{\cf5 \cb1 \
-\cb3             \cf7 from\cf5  \cf10 \{\cf5  \cf4 opacity:\cf5  \cf11 0\cf10 ;\cf5  \cf10 \}\cf5 \cb1 \
-\cb3             \cf7 to\cf5  \cf10 \{\cf5  \cf4 opacity:\cf5  \cf11 1\cf10 ;\cf5  \cf10 \}\cf5 \cb1 \
-\cb3         \cf10 \}\cf5 \cb1 \
-\cb3         \cf9 @keyframes\cf5  \cf7 scaleIn\cf5  \cf10 \{\cf5 \cb1 \
-\cb3             \cf7 from\cf5  \cf10 \{\cf5  \cf4 opacity:\cf5  \cf11 0\cf10 ;\cf5  \cf4 transform:\cf5  \cf7 scale(\cf11 0.9\cf7 )\cf10 ;\cf5  \cf10 \}\cf5 \cb1 \
-\cb3             \cf7 to\cf5  \cf10 \{\cf5  \cf4 opacity:\cf5  \cf11 1\cf10 ;\cf5  \cf4 transform:\cf5  \cf7 scale(\cf11 1\cf7 )\cf10 ;\cf5  \cf10 \}\cf5 \cb1 \
-\cb3         \cf10 \}\cf5 \cb1 \
-\cb3         \cf2 .animate-fadeIn\cf5  \cf10 \{\cf5  \cf4 animation:\cf5  \cf7 fadeIn\cf5  \cf11 0.5s\cf5  \cf7 ease-out\cf10 ;\cf5  \cf10 \}\cf5 \cb1 \
-\cb3         \cf2 .animate-scaleIn\cf5  \cf10 \{\cf5  \cf4 animation:\cf5  \cf7 scaleIn\cf5  \cf11 0.4s\cf5  \cf7 cubic-bezier(\cf11 0.175\cf10 ,\cf5  \cf11 0.885\cf10 ,\cf5  \cf11 0.32\cf10 ,\cf5  \cf11 1.275\cf7 )\cf10 ;\cf5  \cf10 \}\cf5 \cb1 \
-\cb3     \cf6 </\cf2 style\cf6 >\cf5 \cb1 \
-\cf6 \cb3 </\cf2 head\cf6 >\cf5 \cb1 \
-\cf6 \cb3 <\cf2 body\cf5  \cf4 class\cf6 =\cf7 "bg-black text-white font-sans overflow-x-hidden"\cf6 >\cf5 \cb1 \
-\cb3     \cf6 <\cf2 div\cf5  \cf4 id\cf6 =\cf7 "root"\cf6 ></\cf2 div\cf6 >\cf5 \cb1 \
-\
-\cb3     \cf6 <\cf2 script\cf5  \cf4 type\cf6 =\cf7 "text/babel"\cf6 >\cf5 \cb1 \
-\cb3         const \{ useState, useEffect \} = React;\cb1 \
-\
-\cb3         // --- Icons Components (SVG) ---\cb1 \
-\cb3         const PackageIcon = (\{ size = 24, className = "" \}) => (\cb1 \
-\cb3             <svg xmlns="http://www.w3.org/2000/svg" width=\{size\} height=\{size\} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className=\{className\}><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22v-9"/></svg>\cb1 \
-\cb3         );\cb1 \
-\cb3         const CheckIcon = (\{ size = 24, className = "", strokeWidth = 2 \}) => (\cb1 \
-\cb3             <svg xmlns="http://www.w3.org/2000/svg" width=\{size\} height=\{size\} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth=\{strokeWidth\} strokeLinecap="round" strokeLinejoin="round" className=\{className\}><polyline points="20 6 9 17 4 12"/></svg>\cb1 \
-\cb3         );\cb1 \
-\cb3         const MapPinIcon = (\{ size = 24, className = "" \}) => (\cb1 \
-\cb3             <svg xmlns="http://www.w3.org/2000/svg" width=\{size\} height=\{size\} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className=\{className\}><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>\cb1 \
-\cb3         );\cb1 \
-\cb3         const TruckIcon = (\{ size = 24, className = "" \}) => (\cb1 \
-\cb3             <svg xmlns="http://www.w3.org/2000/svg" width=\{size\} height=\{size\} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className=\{className\}><path d="M10 17h4"/><path d="M5 17h.01"/><path d="M19 17h.01"/><path d="M5 17a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11.72a2 2 0 0 1 1.41.59l3.88 5.18a2 2 0 0 1 .59 1.41V15a2 2 0 0 1-2 2H5Z"/><path d="M22 17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2"/></svg>\cb1 \
-\cb3         );\cb1 \
-\cb3         const Loader2Icon = (\{ size = 24, className = "" \}) => (\cb1 \
-\cb3             <svg xmlns="http://www.w3.org/2000/svg" width=\{size\} height=\{size\} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className=\{className\}><path d="M21 12a9 9 0 1 1-6.219-8.56"/></svg>\cb1 \
-\cb3         );\cb1 \
-\
-\cb3         // --- Main App Component ---\cb1 \
-\cb3         function App() \{\cb1 \
-\cb3             const [currentView, setCurrentView] = useState('start');\cb1 \
-\cb3             const [isSpinning, setIsSpinning] = useState(false);\cb1 \
-\cb3             const [rotation, setRotation] = useState(0);\cb1 \
-\cb3             const [winner, setWinner] = useState(null);\cb1 \
-\cb3             \cb1 \
-\cb3             // Prize Data\cb1 \
-\cb3             const items = [\cb1 \
-\cb3                 \{ id: 1, name: 'iPhone 17 Pro', color: '#3b82f6', image: 'https://img.jabko.ua/image/cache/catalog/products/2025/09/101332/CosmicOrange-1397x1397.png.webp' \},\cb1 \
-\cb3                 \{ id: 2, name: 'iPhone 17 Pro Max', color: '#ec4899', image: 'https://img.jabko.ua/image/cache/catalog/products/2025/09/101325/silver-1397x1397.png.webp' \},\cb1 \
-\cb3                 \{ id: 3, name: 'iPhone 16 Pro', color: '#a855f7', image: 'https://yabloki.ua/media/cache/sylius_shop_product_original/f4/87/iphone-16-pro-128-gb-blue-titanium-5.png.webp' \},\cb1 \
-\cb3                 \{ id: 4, name: 'iPhone 16 Pro Max', color: '#22c55e', image: 'https://yabloki.ua/media/cache/sylius_shop_product_original/76/8c/iphone-16-pro-128-gb-white-titanium-5.png.webp' \},\cb1 \
-\cb3                 \{ id: 5, name: 'iPhone 15', color: '#eab308', image: 'https://yabloki.ua/media/cache/sylius_shop_product_original/5f/e6/iphone-15-yellow-256-mb-1.png.webp' \},\cb1 \
-\cb3                 \{ id: 6, name: 'iPhone 17', color: '#f97316', image: 'https://yabloki.ua/media/cache/sylius_shop_product_original/4b/7d/iphone-17-256-gb-purple-now-3.png.webp' \},\cb1 \
-\cb3                 \{ id: 7, name: 'iPhone 16e', color: '#ef4444', image: 'https://yabloki.ua/media/cache/sylius_shop_product_original/79/14/iphone-se-4-128gb-black-6.png.webp' \},\cb1 \
-\cb3                 \{ id: 8, name: 'iPhone 14 Pro Max', color: '#6366f1', image: 'https://yabloki.ua/media/cache/sylius_shop_product_original/b0/3f/iphone-14-pro-max-256-gold_0b73980c-53df-4ebf-9a22-7322185279e1-1.png.webp' \},\cb1 \
-\cb3             ];\cb1 \
-\
-\cb3             const handleSpin = () => \{\cb1 \
-\cb3                 if (isSpinning) return;\cb1 \
-\cb3                 setIsSpinning(true);\cb1 \
-\
-\cb3                 // 1. Pick a random winner\cb1 \
-\cb3                 const winningIndex = Math.floor(Math.random() * items.length);\cb1 \
-\cb3                 const winningItem = items[winningIndex];\cb1 \
-\
-\cb3                 // 2. Calculate rotation\cb1 \
-\cb3                 const segmentAngle = 360 / items.length;\cb1 \
-\cb3                 const itemAngle = winningIndex * segmentAngle;\cb1 \
-\cb3                 const targetBaseRotation = (360 - itemAngle) % 360;\cb1 \
-\
-\cb3                 // 3. Adjust current rotation\cb1 \
-\cb3                 const currentRotationMod = rotation % 360;\cb1 \
-\cb3                 let adjustment = targetBaseRotation - currentRotationMod;\cb1 \
-\cb3                 \cb1 \
-\cb3                 if (adjustment <= 0) \{\cb1 \
-\cb3                     adjustment += 360;\cb1 \
-\cb3                 \}\cb1 \
-\cb3                 \cb1 \
-\cb3                 const extraSpins = 360 * 5; \cb1 \
-\cb3                 const totalRotationToAdd = extraSpins + adjustment;\cb1 \
-\cb3                 \cb1 \
-\cb3                 setRotation(prev => prev + totalRotationToAdd);\cb1 \
-\cb3                 setWinner(winningItem);\cb1 \
-\
-\cb3                 setTimeout(() => \{\cb1 \
-\cb3                     setIsSpinning(false);\cb1 \
-\cb3                     setCurrentView('winner');\cb1 \
-\cb3                 \}, 4000);\cb1 \
-\cb3             \};\cb1 \
-\
-\cb3             const handleFormSubmit = (e) => \{\cb1 \
-\cb3                 e.preventDefault();\cb1 \
-\cb3                 setCurrentView('processing');\cb1 \
-\cb3                 \cb1 \
-\cb3                 setTimeout(() => \{\cb1 \
-\cb3                     setCurrentView('success');\cb1 \
-\cb3                     setTimeout(() => \{\cb1 \
-\cb3                         setRotation(0);\cb1 \
-\cb3                         setWinner(null);\cb1 \
-\cb3                         setCurrentView('start');\cb1 \
-\cb3                     \}, 3000);\cb1 \
-\cb3                 \}, 2000);\cb1 \
-\cb3             \};\cb1 \
-\
-\cb3             return (\cb1 \
-\cb3                 <div className="min-h-screen flex flex-col items-center justify-center overflow-hidden relative">\cb1 \
-\cb3                     \cb1 \
-\cb3                     \{/* Background Decor */\}\cb1 \
-\cb3                     <div className="absolute top-0 left-0 w-full h-full overflow-hidden z-0 pointer-events-none opacity-20">\cb1 \
-\cb3                         <div className="absolute top-[-10%] left-[-10%] w-[50%] h-[50%] bg-pink-600 rounded-full blur-[120px]"></div>\cb1 \
-\cb3                         <div className="absolute bottom-[-10%] right-[-10%] w-[50%] h-[50%] bg-blue-600 rounded-full blur-[120px]"></div>\cb1 \
-\cb3                     </div>\cb1 \
-\
-\cb3                     <div className="z-10 w-full max-w-md px-6 py-8 flex flex-col items-center relative">\cb1 \
-\cb3                         \cb1 \
-\cb3                         \{/* VIEW: START SCREEN */\}\cb1 \
-\cb3                         \{currentView === 'start' && (\cb1 \
-\cb3                             <div className="flex flex-col items-center text-center animate-fadeIn space-y-8">\cb1 \
-\cb3                                 <div className="mb-6">\cb1 \
-\cb3                                     <PackageIcon size=\{80\} className="text-pink-500 mx-auto mb-4" />\cb1 \
-\cb3                                     <h1 className="text-4xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-pink-500 to-purple-500">\cb1 \
-\cb3                                         SMB Mobile\cb1 \
-\cb3                                     </h1>\cb1 \
-\cb3                                     <p className="text-gray-400 mt-2">Exclusive offers for Small Businesses</p>\cb1 \
-\cb3                                 </div>\cb1 \
-\cb3                                 \cb1 \
-\cb3                                 <button \cb1 \
-\cb3                                     onClick=\{() => setCurrentView('game')\}\cb1 \
-\cb3                                     className="w-full py-4 bg-pink-600 hover:bg-pink-500 text-white text-xl font-bold rounded-2xl shadow-[0_0_20px_rgba(236,72,153,0.5)] transition-all transform hover:scale-105 active:scale-95"\cb1 \
-\cb3                                 >\cb1 \
-\cb3                                     Get Phone Package for SMBs\cb1 \
-\cb3                                 </button>\cb1 \
-\cb3                                 \cb1 \
-\cb3                                 <p className="text-xs text-gray-600 mt-8">Terms and conditions apply. Limited time offer.</p>\cb1 \
-\cb3                             </div>\cb1 \
-\cb3                         )\}\cb1 \
-\
-\cb3                         \{/* VIEW: GAME SCREEN */\}\cb1 \
-\cb3                         \{currentView === 'game' && (\cb1 \
-\cb3                             <div className="flex flex-col items-center w-full animate-fadeIn">\cb1 \
-\cb3                                 <h2 className="text-2xl font-bold mb-8 text-center text-pink-400">Spin & Win</h2>\cb1 \
-\cb3                                 \cb1 \
-\cb3                                 \{/* Roulette Wheel Container */\}\cb1 \
-\cb3                                 <div className="relative w-72 h-72 mb-10">\cb1 \
-\cb3                                     \{/* Pointer */\}\cb1 \
-\cb3                                     <div className="absolute -top-4 left-1/2 transform -translate-x-1/2 z-20">\cb1 \
-\cb3                                         <div className="w-0 h-0 border-l-[15px] border-l-transparent border-r-[15px] border-r-transparent border-t-[30px] border-t-white drop-shadow-lg"></div>\cb1 \
-\cb3                                     </div>\cb1 \
-\
-\cb3                                     \{/* The Wheel */\}\cb1 \
-\cb3                                     <div \cb1 \
-\cb3                                         className="w-full h-full rounded-full border-4 border-gray-800 bg-gray-900 relative shadow-2xl overflow-hidden"\cb1 \
-\cb3                                         style=\{\{\cb1 \
-\cb3                                             transition: 'transform 4s cubic-bezier(0.15, 0, 0.15, 1)',\cb1 \
-\cb3                                             transform: `rotate($\{rotation\}deg)`\cb1 \
-\cb3                                         \}\}\cb1 \
-\cb3                                     >\cb1 \
-\cb3                                         \{/* Wheel Slices */\}\cb1 \
-\cb3                                         \{items.map((item, index) => \{\cb1 \
-\cb3                                             const angle = (360 / items.length) * index;\cb1 \
-\cb3                                             return (\cb1 \
-\cb3                                                 <div \cb1 \
-\cb3                                                     key=\{item.id\}\cb1 \
-\cb3                                                     className="absolute top-0 left-0 w-full h-full"\cb1 \
-\cb3                                                     style=\{\{ \cb1 \
-\cb3                                                         transform: `rotate($\{angle\}deg)`,\cb1 \
-\cb3                                                     \}\}\cb1 \
-\cb3                                                 >\cb1 \
-\cb3                                                     \{/* Slice Line */\}\cb1 \
-\cb3                                                     <div className="absolute top-0 left-1/2 w-0.5 h-1/2 bg-gray-800 origin-bottom transform -translate-x-1/2"></div>\cb1 \
-\cb3                                                     \cb1 \
-\cb3                                                     \{/* Item Content */\}\cb1 \
-\cb3                                                     <div \cb1 \
-\cb3                                                         className="absolute top-4 left-1/2 transform -translate-x-1/2 flex flex-col items-center justify-center"\cb1 \
-\cb3                                                         style=\{\{ width: '60px' \}\}\cb1 \
-\cb3                                                     >\cb1 \
-\cb3                                                         <img \cb1 \
-\cb3                                                             src=\{item.image\} \cb1 \
-\cb3                                                             alt=\{item.name\} \cb1 \
-\cb3                                                             className="w-10 h-10 object-contain drop-shadow-md mb-1" \cb1 \
-\cb3                                                         />\cb1 \
-\cb3                                                         <span className="text-[9px] font-bold text-gray-300 text-center leading-tight">\{item.name\}</span>\cb1 \
-\cb3                                                     </div>\cb1 \
-\cb3                                                 </div>\cb1 \
-\cb3                                             );\cb1 \
-\cb3                                         \})\}\cb1 \
-\cb3                                     </div>\cb1 \
-\cb3                                     \cb1 \
-\cb3                                     \{/* Center Cap */\}\cb1 \
-\cb3                                     <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-12 h-12 bg-gray-800 rounded-full border-2 border-gray-600 shadow-inner flex items-center justify-center z-10">\cb1 \
-\cb3                                         <div className="w-3 h-3 bg-pink-500 rounded-full animate-pulse"></div>\cb1 \
-\cb3                                     </div>\cb1 \
-\cb3                                 </div>\cb1 \
-\
-\cb3                                 <button \cb1 \
-\cb3                                     onClick=\{handleSpin\}\cb1 \
-\cb3                                     disabled=\{isSpinning\}\cb1 \
-\cb3                                     className=\{`w-full max-w-xs py-3 rounded-xl font-bold text-lg transition-all $\{\cb1 \
-\cb3                                         isSpinning \cb1 \
-\cb3                                         ? 'bg-gray-700 text-gray-400 cursor-not-allowed' \cb1 \
-\cb3                                         : 'bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-400 hover:to-purple-500 text-white shadow-lg transform hover:scale-105 active:scale-95'\cb1 \
-\cb3                                     \}`\}\cb1 \
-\cb3                                 >\cb1 \
-\cb3                                     \{isSpinning ? 'Spinning...' : 'Get iPhone'\}\cb1 \
-\cb3                                 </button>\cb1 \
-\cb3                             </div>\cb1 \
-\cb3                         )\}\cb1 \
-\
-\cb3                         \{/* VIEW: WINNER MODAL */\}\cb1 \
-\cb3                         \{currentView === 'winner' && winner && (\cb1 \
-\cb3                             <div className="fixed inset-0 z-50 flex items-center justify-center p-4">\cb1 \
-\cb3                                 \{/* Backdrop Blur */\}\cb1 \
-\cb3                                 <div className="absolute inset-0 bg-black/60 backdrop-blur-md animate-fadeIn"></div>\cb1 \
-\cb3                                 \cb1 \
-\cb3                                 \{/* Content */\}\cb1 \
-\cb3                                 <div className="relative z-10 bg-gray-900 border border-gray-800 rounded-3xl p-8 flex flex-col items-center text-center shadow-2xl w-full max-w-sm animate-scaleIn">\cb1 \
-\cb3                                     \cb1 \
-\cb3                                     \{/* Confetti effect */\}\cb1 \
-\cb3                                     <div className="absolute top-0 left-0 w-full h-full overflow-hidden opacity-10 rounded-3xl pointer-events-none">\cb1 \
-\cb3                                         <div className="absolute top-10 left-10 w-4 h-4 bg-yellow-400 rounded-full"></div>\cb1 \
-\cb3                                         <div className="absolute bottom-10 right-10 w-6 h-6 bg-pink-400 rounded-full"></div>\cb1 \
-\cb3                                         <div className="absolute top-1/2 right-4 w-3 h-3 bg-blue-400 rounded-full"></div>\cb1 \
-\cb3                                     </div>\cb1 \
-\
-\cb3                                     <h2 className="text-xl text-gray-300 uppercase tracking-wider mb-2">You Won!</h2>\cb1 \
-\cb3                                     <h1 className="text-3xl font-extrabold text-white mb-6 bg-clip-text text-transparent bg-gradient-to-r from-pink-400 to-yellow-400">\cb1 \
-\cb3                                         \{winner.name\}\cb1 \
-\cb3                                     </h1>\cb1 \
-\cb3                                     \cb1 \
-\cb3                                     <div className="relative mb-8">\cb1 \
-\cb3                                         <div className="absolute inset-0 bg-gradient-to-r from-pink-500 to-purple-600 blur-xl opacity-50 rounded-full"></div>\cb1 \
-\cb3                                         <img \cb1 \
-\cb3                                             src=\{winner.image\} \cb1 \
-\cb3                                             alt=\{winner.name\} \cb1 \
-\cb3                                             className="relative w-40 h-40 object-contain drop-shadow-2xl transform hover:scale-110 transition-transform duration-500"\cb1 \
-\cb3                                         />\cb1 \
-\cb3                                     </div>\cb1 \
-\
-\cb3                                     <button \cb1 \
-\cb3                                         onClick=\{() => setCurrentView('form')\}\cb1 \
-\cb3                                         className="w-full py-3 bg-pink-600 hover:bg-pink-500 text-white font-bold rounded-xl shadow-lg shadow-pink-600/30 transition-all active:scale-95"\cb1 \
-\cb3                                     >\cb1 \
-\cb3                                         Ship to Home\cb1 \
-\cb3                                     </button>\cb1 \
-\cb3                                 </div>\cb1 \
-\cb3                             </div>\cb1 \
-\cb3                         )\}\cb1 \
-\
-\cb3                         \{/* VIEW: FORM SCREEN */\}\cb1 \
-\cb3                         \{currentView === 'form' && (\cb1 \
-\cb3                             <div className="w-full max-w-md animate-fadeIn">\cb1 \
-\cb3                                 <div className="mb-6 flex items-center text-gray-400 cursor-pointer" onClick=\{() => setCurrentView('game')\}>\cb1 \
-\cb3                                     <span>\uc0\u8592  Back</span>\cb1 \
-\cb3                                 </div>\cb1 \
-\cb3                                 \cb1 \
-\cb3                                 <h2 className="text-2xl font-bold text-white mb-2">Delivery Details</h2>\cb1 \
-\cb3                                 <p className="text-gray-400 mb-6 text-sm">Where should we send your prize?</p>\cb1 \
-\cb3                                 \cb1 \
-\cb3                                 <form onSubmit=\{handleFormSubmit\} className="space-y-4">\cb1 \
-\cb3                                     <div>\cb1 \
-\cb3                                         <label className="block text-xs font-bold text-gray-500 uppercase mb-1">Full Name</label>\cb1 \
-\cb3                                         <input required type="text" placeholder="John Doe" className="w-full bg-gray-800 border border-gray-700 rounded-lg p-3 text-white focus:outline-none focus:border-pink-500 transition-colors" />\cb1 \
-\cb3                                     </div>\cb1 \
-\cb3                                     \cb1 \
-\cb3                                     <div>\cb1 \
-\cb3                                         <label className="block text-xs font-bold text-gray-500 uppercase mb-1">Street Address</label>\cb1 \
-\cb3                                         <div className="relative">\cb1 \
-\cb3                                             <div className="absolute left-3 top-3 text-gray-500">\cb1 \
-\cb3                                                 <MapPinIcon size=\{18\} />\cb1 \
-\cb3                                             </div>\cb1 \
-\cb3                                             <input required type="text" placeholder="1234 Main St" className="w-full bg-gray-800 border border-gray-700 rounded-lg p-3 pl-10 text-white focus:outline-none focus:border-pink-500 transition-colors" />\cb1 \
-\cb3                                         </div>\cb1 \
-\cb3                                     </div>\cb1 \
-\
-\cb3                                     <div className="flex gap-3">\cb1 \
-\cb3                                         <div className="w-1/2">\cb1 \
-\cb3                                             <label className="block text-xs font-bold text-gray-500 uppercase mb-1">City</label>\cb1 \
-\cb3                                             <input required type="text" placeholder="New York" className="w-full bg-gray-800 border border-gray-700 rounded-lg p-3 text-white focus:outline-none focus:border-pink-500 transition-colors" />\cb1 \
-\cb3                                         </div>\cb1 \
-\cb3                                         <div className="w-1/4">\cb1 \
-\cb3                                             <label className="block text-xs font-bold text-gray-500 uppercase mb-1">State</label>\cb1 \
-\cb3                                             <input required type="text" placeholder="NY" className="w-full bg-gray-800 border border-gray-700 rounded-lg p-3 text-white focus:outline-none focus:border-pink-500 transition-colors" />\cb1 \
-\cb3                                         </div>\cb1 \
-\cb3                                         <div className="w-1/4">\cb1 \
-\cb3                                             <label className="block text-xs font-bold text-gray-500 uppercase mb-1">Zip</label>\cb1 \
-\cb3                                             <input required type="text" placeholder="10001" className="w-full bg-gray-800 border border-gray-700 rounded-lg p-3 text-white focus:outline-none focus:border-pink-500 transition-colors" />\cb1 \
-\cb3                                         </div>\cb1 \
-\cb3                                     </div>\cb1 \
-\
-\cb3                                     <div className="pt-4">\cb1 \
-\cb3                                         <button type="submit" className="w-full py-4 bg-pink-600 hover:bg-pink-500 text-white font-bold rounded-xl shadow-lg transition-all active:scale-95 flex items-center justify-center gap-2">\cb1 \
-\cb3                                             <TruckIcon size=\{20\} />\cb1 \
-\cb3                                             Get Prize\cb1 \
-\cb3                                         </button>\cb1 \
-\cb3                                     </div>\cb1 \
-\cb3                                 </form>\cb1 \
-\cb3                             </div>\cb1 \
-\cb3                         )\}\cb1 \
-\
-\cb3                         \{/* VIEW: PROCESSING */\}\cb1 \
-\cb3                         \{currentView === 'processing' && (\cb1 \
-\cb3                             <div className="flex flex-col items-center justify-center h-64 animate-fadeIn">\cb1 \
-\cb3                                 <Loader2Icon size=\{48\} className="text-pink-500 animate-spin mb-4" />\cb1 \
-\cb3                                 <p className="text-gray-300">Processing order...</p>\cb1 \
-\cb3                             </div>\cb1 \
-\cb3                         )\}\cb1 \
-\
-\cb3                         \{/* VIEW: SUCCESS */\}\cb1 \
-\cb3                         \{currentView === 'success' && (\cb1 \
-\cb3                             <div className="flex flex-col items-center justify-center text-center animate-scaleIn">\cb1 \
-\cb3                                 <div className="w-20 h-20 bg-green-500 rounded-full flex items-center justify-center shadow-[0_0_30px_rgba(34,197,94,0.6)] mb-6">\cb1 \
-\cb3                                     <CheckIcon size=\{40\} className="text-white" strokeWidth=\{4\} />\cb1 \
-\cb3                                 </div>\cb1 \
-\cb3                                 <h2 className="text-2xl font-bold text-white mb-2">Success!</h2>\cb1 \
-\cb3                                 <p className="text-gray-300">Your prize will be delivered soon.</p>\cb1 \
-\cb3                                 <p className="text-xs text-gray-600 mt-8">Redirecting...</p>\cb1 \
-\cb3                             </div>\cb1 \
-\cb3                         )\}\cb1 \
-\
-\cb3                     </div>\cb1 \
-\cb3                 </div>\cb1 \
-\cb3             );\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         const root = ReactDOM.createRoot(document.getElementById('root'));\cb1 \
-\cb3         root.render(<App />);\cb1 \
-\cb3     \cf6 </\cf2 script\cf6 >\cf5 \cb1 \
-\cf6 \cb3 </\cf2 body\cf6 >\cf5 \cb1 \
-\cf6 \cb3 </\cf2 html\cf6 >\cf5 \cb1 \
-}
+    <style>
+        /* Custom Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes scaleIn {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        .animate-fadeIn { animation: fadeIn 0.5s ease-out; }
+        .animate-scaleIn { animation: scaleIn 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+    </style>
+</head>
+<body class="bg-black text-white font-sans overflow-x-hidden">
+    <div id="root"></div>
+
+    <script type="text/babel">
+        const { useState, useEffect } = React;
+
+        // --- Icons Components (SVG) ---
+        const PackageIcon = ({ size = 24, className = "" }) => (
+            <svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22v-9"/></svg>
+        );
+        const CheckIcon = ({ size = 24, className = "", strokeWidth = 2 }) => (
+            <svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={strokeWidth} strokeLinecap="round" strokeLinejoin="round" className={className}><polyline points="20 6 9 17 4 12"/></svg>
+        );
+        const MapPinIcon = ({ size = 24, className = "" }) => (
+            <svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        );
+        const TruckIcon = ({ size = 24, className = "" }) => (
+            <svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><path d="M10 17h4"/><path d="M5 17h.01"/><path d="M19 17h.01"/><path d="M5 17a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11.72a2 2 0 0 1 1.41.59l3.88 5.18a2 2 0 0 1 .59 1.41V15a2 2 0 0 1-2 2H5Z"/><path d="M22 17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2"/></svg>
+        );
+        const Loader2Icon = ({ size = 24, className = "" }) => (
+            <svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><path d="M21 12a9 9 0 1 1-6.219-8.56"/></svg>
+        );
+
+        // --- Main App Component ---
+        function App() {
+            const [currentView, setCurrentView] = useState('start');
+            const [isSpinning, setIsSpinning] = useState(false);
+            const [rotation, setRotation] = useState(0);
+            const [winner, setWinner] = useState(null);
+            
+            // Prize Data
+            const items = [
+                { id: 1, name: 'iPhone 17 Pro', color: '#3b82f6', image: 'https://img.jabko.ua/image/cache/catalog/products/2025/09/101332/CosmicOrange-1397x1397.png.webp' },
+                { id: 2, name: 'iPhone 17 Pro Max', color: '#ec4899', image: 'https://img.jabko.ua/image/cache/catalog/products/2025/09/101325/silver-1397x1397.png.webp' },
+                { id: 3, name: 'iPhone 16 Pro', color: '#a855f7', image: 'https://yabloki.ua/media/cache/sylius_shop_product_original/f4/87/iphone-16-pro-128-gb-blue-titanium-5.png.webp' },
+                { id: 4, name: 'iPhone 16 Pro Max', color: '#22c55e', image: 'https://yabloki.ua/media/cache/sylius_shop_product_original/76/8c/iphone-16-pro-128-gb-white-titanium-5.png.webp' },
+                { id: 5, name: 'iPhone 15', color: '#eab308', image: 'https://yabloki.ua/media/cache/sylius_shop_product_original/5f/e6/iphone-15-yellow-256-mb-1.png.webp' },
+                { id: 6, name: 'iPhone 17', color: '#f97316', image: 'https://yabloki.ua/media/cache/sylius_shop_product_original/4b/7d/iphone-17-256-gb-purple-now-3.png.webp' },
+                { id: 7, name: 'iPhone 16e', color: '#ef4444', image: 'https://yabloki.ua/media/cache/sylius_shop_product_original/79/14/iphone-se-4-128gb-black-6.png.webp' },
+                { id: 8, name: 'iPhone 14 Pro Max', color: '#6366f1', image: 'https://yabloki.ua/media/cache/sylius_shop_product_original/b0/3f/iphone-14-pro-max-256-gold_0b73980c-53df-4ebf-9a22-7322185279e1-1.png.webp' },
+            ];
+
+            const handleSpin = () => {
+                if (isSpinning) return;
+                setIsSpinning(true);
+
+                // 1. Pick a random winner
+                const winningIndex = Math.floor(Math.random() * items.length);
+                const winningItem = items[winningIndex];
+
+                // 2. Calculate rotation
+                const segmentAngle = 360 / items.length;
+                const itemAngle = winningIndex * segmentAngle;
+                const targetBaseRotation = (360 - itemAngle) % 360;
+
+                // 3. Adjust current rotation
+                const currentRotationMod = rotation % 360;
+                let adjustment = targetBaseRotation - currentRotationMod;
+                
+                if (adjustment <= 0) {
+                    adjustment += 360;
+                }
+                
+                const extraSpins = 360 * 5; 
+                const totalRotationToAdd = extraSpins + adjustment;
+                
+                setRotation(prev => prev + totalRotationToAdd);
+                setWinner(winningItem);
+
+                setTimeout(() => {
+                    setIsSpinning(false);
+                    setCurrentView('winner');
+                }, 4000);
+            };
+
+            const handleFormSubmit = (e) => {
+                e.preventDefault();
+                setCurrentView('processing');
+                
+                setTimeout(() => {
+                    setCurrentView('success');
+                    setTimeout(() => {
+                        setRotation(0);
+                        setWinner(null);
+                        setCurrentView('start');
+                    }, 3000);
+                }, 2000);
+            };
+
+            return (
+                <div className="min-h-screen flex flex-col items-center justify-center overflow-hidden relative">
+                    
+                    {/* Background Decor */}
+                    <div className="absolute top-0 left-0 w-full h-full overflow-hidden z-0 pointer-events-none opacity-20">
+                        <div className="absolute top-[-10%] left-[-10%] w-[50%] h-[50%] bg-pink-600 rounded-full blur-[120px]"></div>
+                        <div className="absolute bottom-[-10%] right-[-10%] w-[50%] h-[50%] bg-blue-600 rounded-full blur-[120px]"></div>
+                    </div>
+
+                    <div className="z-10 w-full max-w-md px-6 py-8 flex flex-col items-center relative">
+                        
+                        {/* VIEW: START SCREEN */}
+                        {currentView === 'start' && (
+                            <div className="flex flex-col items-center text-center animate-fadeIn space-y-8">
+                                <div className="mb-6">
+                                    <PackageIcon size={80} className="text-pink-500 mx-auto mb-4" />
+                                    <h1 className="text-4xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-pink-500 to-purple-500">
+                                        SMB Mobile
+                                    </h1>
+                                    <p className="text-gray-400 mt-2">Exclusive offers for Small Businesses</p>
+                                </div>
+                                
+                                <button 
+                                    onClick={() => setCurrentView('game')}
+                                    className="w-full py-4 bg-pink-600 hover:bg-pink-500 text-white text-xl font-bold rounded-2xl shadow-[0_0_20px_rgba(236,72,153,0.5)] transition-all transform hover:scale-105 active:scale-95"
+                                >
+                                    Get Phone Package for SMBs
+                                </button>
+                                
+                                <p className="text-xs text-gray-600 mt-8">Terms and conditions apply. Limited time offer.</p>
+                            </div>
+                        )}
+
+                        {/* VIEW: GAME SCREEN */}
+                        {currentView === 'game' && (
+                            <div className="flex flex-col items-center w-full animate-fadeIn">
+                                <h2 className="text-2xl font-bold mb-8 text-center text-pink-400">Spin & Win</h2>
+                                
+                                {/* Roulette Wheel Container */}
+                                <div className="relative w-72 h-72 mb-10">
+                                    {/* Pointer */}
+                                    <div className="absolute -top-4 left-1/2 transform -translate-x-1/2 z-20">
+                                        <div className="w-0 h-0 border-l-[15px] border-l-transparent border-r-[15px] border-r-transparent border-t-[30px] border-t-white drop-shadow-lg"></div>
+                                    </div>
+
+                                    {/* The Wheel */}
+                                    <div 
+                                        className="w-full h-full rounded-full border-4 border-gray-800 bg-gray-900 relative shadow-2xl overflow-hidden"
+                                        style={{
+                                            transition: 'transform 4s cubic-bezier(0.15, 0, 0.15, 1)',
+                                            transform: `rotate(${rotation}deg)`
+                                        }}
+                                    >
+                                        {/* Wheel Slices */}
+                                        {items.map((item, index) => {
+                                            const angle = (360 / items.length) * index;
+                                            return (
+                                                <div 
+                                                    key={item.id}
+                                                    className="absolute top-0 left-0 w-full h-full"
+                                                    style={{ 
+                                                        transform: `rotate(${angle}deg)`,
+                                                    }}
+                                                >
+                                                    {/* Slice Line */}
+                                                    <div className="absolute top-0 left-1/2 w-0.5 h-1/2 bg-gray-800 origin-bottom transform -translate-x-1/2"></div>
+                                                    
+                                                    {/* Item Content */}
+                                                    <div 
+                                                        className="absolute top-4 left-1/2 transform -translate-x-1/2 flex flex-col items-center justify-center"
+                                                        style={{ width: '60px' }}
+                                                    >
+                                                        <img 
+                                                            src={item.image} 
+                                                            alt={item.name} 
+                                                            className="w-10 h-10 object-contain drop-shadow-md mb-1" 
+                                                        />
+                                                        <span className="text-[9px] font-bold text-gray-300 text-center leading-tight">{item.name}</span>
+                                                    </div>
+                                                </div>
+                                            );
+                                        })}
+                                    </div>
+                                    
+                                    {/* Center Cap */}
+                                    <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-12 h-12 bg-gray-800 rounded-full border-2 border-gray-600 shadow-inner flex items-center justify-center z-10">
+                                        <div className="w-3 h-3 bg-pink-500 rounded-full animate-pulse"></div>
+                                    </div>
+                                </div>
+
+                                <button 
+                                    onClick={handleSpin}
+                                    disabled={isSpinning}
+                                    className={`w-full max-w-xs py-3 rounded-xl font-bold text-lg transition-all ${
+                                        isSpinning 
+                                        ? 'bg-gray-700 text-gray-400 cursor-not-allowed' 
+                                        : 'bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-400 hover:to-purple-500 text-white shadow-lg transform hover:scale-105 active:scale-95'
+                                    }`}
+                                >
+                                    {isSpinning ? 'Spinning...' : 'Get iPhone'}
+                                </button>
+                            </div>
+                        )}
+
+                        {/* VIEW: WINNER MODAL */}
+                        {currentView === 'winner' && winner && (
+                            <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
+                                {/* Backdrop Blur */}
+                                <div className="absolute inset-0 bg-black/60 backdrop-blur-md animate-fadeIn"></div>
+                                
+                                {/* Content */}
+                                <div className="relative z-10 bg-gray-900 border border-gray-800 rounded-3xl p-8 flex flex-col items-center text-center shadow-2xl w-full max-w-sm animate-scaleIn">
+                                    
+                                    {/* Confetti effect */}
+                                    <div className="absolute top-0 left-0 w-full h-full overflow-hidden opacity-10 rounded-3xl pointer-events-none">
+                                        <div className="absolute top-10 left-10 w-4 h-4 bg-yellow-400 rounded-full"></div>
+                                        <div className="absolute bottom-10 right-10 w-6 h-6 bg-pink-400 rounded-full"></div>
+                                        <div className="absolute top-1/2 right-4 w-3 h-3 bg-blue-400 rounded-full"></div>
+                                    </div>
+
+                                    <h2 className="text-xl text-gray-300 uppercase tracking-wider mb-2">You Won!</h2>
+                                    <h1 className="text-3xl font-extrabold text-white mb-6 bg-clip-text text-transparent bg-gradient-to-r from-pink-400 to-yellow-400">
+                                        {winner.name}
+                                    </h1>
+                                    
+                                    <div className="relative mb-8">
+                                        <div className="absolute inset-0 bg-gradient-to-r from-pink-500 to-purple-600 blur-xl opacity-50 rounded-full"></div>
+                                        <img 
+                                            src={winner.image} 
+                                            alt={winner.name} 
+                                            className="relative w-40 h-40 object-contain drop-shadow-2xl transform hover:scale-110 transition-transform duration-500"
+                                        />
+                                    </div>
+
+                                    <button 
+                                        onClick={() => setCurrentView('form')}
+                                        className="w-full py-3 bg-pink-600 hover:bg-pink-500 text-white font-bold rounded-xl shadow-lg shadow-pink-600/30 transition-all active:scale-95"
+                                    >
+                                        Ship to Home
+                                    </button>
+                                </div>
+                            </div>
+                        )}
+
+                        {/* VIEW: FORM SCREEN */}
+                        {currentView === 'form' && (
+                            <div className="w-full max-w-md animate-fadeIn">
+                                <div className="mb-6 flex items-center text-gray-400 cursor-pointer" onClick={() => setCurrentView('game')}>
+                                    <span>← Back</span>
+                                </div>
+                                
+                                <h2 className="text-2xl font-bold text-white mb-2">Delivery Details</h2>
+                                <p className="text-gray-400 mb-6 text-sm">Where should we send your prize?</p>
+                                
+                                <form onSubmit={handleFormSubmit} className="space-y-4">
+                                    <div>
+                                        <label className="block text-xs font-bold text-gray-500 uppercase mb-1">Full Name</label>
+                                        <input required type="text" placeholder="John Doe" className="w-full bg-gray-800 border border-gray-700 rounded-lg p-3 text-white focus:outline-none focus:border-pink-500 transition-colors" />
+                                    </div>
+                                    
+                                    <div>
+                                        <label className="block text-xs font-bold text-gray-500 uppercase mb-1">Street Address</label>
+                                        <div className="relative">
+                                            <div className="absolute left-3 top-3 text-gray-500">
+                                                <MapPinIcon size={18} />
+                                            </div>
+                                            <input required type="text" placeholder="1234 Main St" className="w-full bg-gray-800 border border-gray-700 rounded-lg p-3 pl-10 text-white focus:outline-none focus:border-pink-500 transition-colors" />
+                                        </div>
+                                    </div>
+
+                                    <div className="flex gap-3">
+                                        <div className="w-1/2">
+                                            <label className="block text-xs font-bold text-gray-500 uppercase mb-1">City</label>
+                                            <input required type="text" placeholder="New York" className="w-full bg-gray-800 border border-gray-700 rounded-lg p-3 text-white focus:outline-none focus:border-pink-500 transition-colors" />
+                                        </div>
+                                        <div className="w-1/4">
+                                            <label className="block text-xs font-bold text-gray-500 uppercase mb-1">State</label>
+                                            <input required type="text" placeholder="NY" className="w-full bg-gray-800 border border-gray-700 rounded-lg p-3 text-white focus:outline-none focus:border-pink-500 transition-colors" />
+                                        </div>
+                                        <div className="w-1/4">
+                                            <label className="block text-xs font-bold text-gray-500 uppercase mb-1">Zip</label>
+                                            <input required type="text" placeholder="10001" className="w-full bg-gray-800 border border-gray-700 rounded-lg p-3 text-white focus:outline-none focus:border-pink-500 transition-colors" />
+                                        </div>
+                                    </div>
+
+                                    <div className="pt-4">
+                                        <button type="submit" className="w-full py-4 bg-pink-600 hover:bg-pink-500 text-white font-bold rounded-xl shadow-lg transition-all active:scale-95 flex items-center justify-center gap-2">
+                                            <TruckIcon size={20} />
+                                            Get Prize
+                                        </button>
+                                    </div>
+                                </form>
+                            </div>
+                        )}
+
+                        {/* VIEW: PROCESSING */}
+                        {currentView === 'processing' && (
+                            <div className="flex flex-col items-center justify-center h-64 animate-fadeIn">
+                                <Loader2Icon size={48} className="text-pink-500 animate-spin mb-4" />
+                                <p className="text-gray-300">Processing order...</p>
+                            </div>
+                        )}
+
+                        {/* VIEW: SUCCESS */}
+                        {currentView === 'success' && (
+                            <div className="flex flex-col items-center justify-center text-center animate-scaleIn">
+                                <div className="w-20 h-20 bg-green-500 rounded-full flex items-center justify-center shadow-[0_0_30px_rgba(34,197,94,0.6)] mb-6">
+                                    <CheckIcon size={40} className="text-white" strokeWidth={4} />
+                                </div>
+                                <h2 className="text-2xl font-bold text-white mb-2">Success!</h2>
+                                <p className="text-gray-300">Your prize will be delivered soon.</p>
+                                <p className="text-xs text-gray-600 mt-8">Redirecting...</p>
+                            </div>
+                        )}
+
+                    </div>
+                </div>
+            );
+        }
+
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<App />);
+    </script>
+</body>
+</html>
